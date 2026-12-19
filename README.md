@@ -1,30 +1,27 @@
-# PraNav IT Solutions — website starter
+# PraNav IT Solutions — updated corporate website
 
-This is a responsive, single-page corporate website built with plain HTML and CSS. It has no paid libraries, build tools, or backend requirements.
+## Included
+- `index.html` — responsive corporate website
+- `assets/pranav-logo.webp` — company logo supplied by PraNav
+- Main services: IT Infrastructure & Networking; IT Support & Maintenance
+- Six client cards with text-based wordmarks and short public profile descriptions where verifiable
+- Contact details shown from the existing PraNav website: info@pranavitsolutions.com / 080 2860 2402
 
-## Preview locally
-1. Extract the ZIP file.
-2. Open `index.html` in Chrome, Edge, or Firefox.
+## Update the live GitHub Pages website
+1. Extract this ZIP on your computer.
+2. Open your GitHub repository: https://github.com/santhupv-dotcom/pranav-it-solutions
+3. Open the repository's `Code` tab.
+4. Click **Add file → Upload files**.
+5. Upload the new `index.html` and the `assets` folder (containing `pranav-logo.webp`).
+   - Keep `index.html` at the repository root.
+   - Keep the logo at `assets/pranav-logo.webp`.
+6. Commit the changes to the `main` branch.
+7. Wait a few minutes and refresh https://santhupv-dotcom.github.io/pranav-it-solutions/
 
-## Publish free with GitHub Pages
-1. Create or sign in to a GitHub account.
-2. Create a new **public** repository, for example `pranav-it-solutions`.
-3. Upload `index.html` to the repository's root folder.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch `main` and folder `/ (root)`, then Save.
-7. Wait for GitHub Pages to publish. Your site address will be similar to:
-   `https://YOUR-USERNAME.github.io/pranav-it-solutions/`
-
-## Before publishing — replace the draft details
-- Confirm that the six service categories accurately describe PraNav IT Solutions.
-- Replace `hello@yourcompany.com` in the email link with the official company email.
-- Add the official phone number, WhatsApp link, office address and social links if desired.
-- Replace the About section with the company's verified history, location and credentials.
-- Add real project/customer references only with permission.
-- Add a privacy notice if you later collect personal information through a form.
-
-## Notes
-- GitHub Pages hosting is free for public repositories.
-- A custom `.com` or `.in` domain is optional and normally costs extra.
-- This starter does not collect or store form submissions. The contact button opens the visitor's email app.
+## Before public launch
+- Confirm client listing permission and approved use of each client name/logo.
+- Replace text-based client wordmarks with official logo files supplied/approved by each client.
+- Confirm the SPERA company profile description before adding industry-specific details.
+- Confirm all service items are currently offered by PraNav.
+- Existing company contact details were taken from the public company website; verify they are current.
+- The page does not collect visitor data or submit a web form.

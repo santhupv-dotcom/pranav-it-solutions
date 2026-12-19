@@ -1,109 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PraNav IT Solutions — practical technology services for modern businesses.">
-  <meta name="theme-color" content="#0b1f3a">
-  <title>PraNav IT Solutions | Technology that moves business forward</title>
-  <style>
-    :root{--navy:#0b1f3a;--blue:#1769e0;--cyan:#20b8c8;--ink:#172338;--muted:#65748b;--pale:#f3f7fc;--white:#fff;--line:#e3eaf3}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 40px));margin:auto}
-    header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);letter-spacing:-.4px}
-    .mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:white;font-size:19px;font-weight:900}
-    .brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:700;margin-top:-3px}
-    nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:650;color:#43516a}nav a:hover{color:var(--blue)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:9px;background:var(--blue);color:#fff;font-weight:700;font-size:14px;box-shadow:0 8px 20px #1769e033;transition:.2s}
-    .btn:hover{transform:translateY(-2px);background:#0e57c5}.btn.outline{background:transparent;color:var(--blue);border:1px solid #b9d0f4;box-shadow:none}
-    .hero{background:radial-gradient(circle at 80% 20%,#173f72 0,#0b1f3a 42%,#07172b 100%);color:white;overflow:hidden;position:relative}
-    .hero:after{content:"";position:absolute;width:540px;height:540px;border:1px solid #ffffff18;border-radius:50%;right:-120px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}
-    .hero-grid{min-height:590px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:50px;padding:80px 0;position:relative;z-index:1}
-    .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:2.2px;color:#76dce5;font-weight:800}.hero h1{font-size:clamp(40px,5vw,62px);line-height:1.08;letter-spacing:-2px;margin:18px 0 22px;max-width:680px}
-    .hero p{font-size:18px;color:#c6d4e6;max-width:580px;margin:0 0 30px}.actions{display:flex;gap:14px;flex-wrap:wrap}.hero .outline{color:white;border-color:#ffffff55}
-    .visual{min-height:370px;position:relative;display:grid;place-items:center}.orb{width:300px;height:300px;border-radius:50%;background:linear-gradient(145deg,#1b83e9,#18c2c5);filter:drop-shadow(0 25px 60px #00a8db44);display:grid;place-items:center;position:relative}
-    .orb:before,.orb:after{content:"";position:absolute;border:1px solid #ffffff50;border-radius:50%;inset:-30px}.orb:after{inset:-62px;border-color:#ffffff24}
-    .chip{position:absolute;background:#ffffff12;border:1px solid #ffffff30;backdrop-filter:blur(12px);border-radius:13px;padding:14px 17px;color:#fff;box-shadow:0 15px 40px #0002;font-size:13px}
-    .chip strong{display:block;font-size:15px}.chip.one{top:35px;left:0}.chip.two{right:-5px;top:125px}.chip.three{bottom:28px;left:22px}
-    .section{padding:88px 0}.section.alt{background:var(--pale)}.section-head{text-align:center;max-width:690px;margin:0 auto 46px}.section-head .eyebrow{color:var(--blue)}h2{font-size:clamp(30px,3vw,42px);line-height:1.15;letter-spacing:-1px;color:var(--navy);margin:12px 0 14px}.section-head p{color:var(--muted);margin:0}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{padding:28px;background:white;border:1px solid var(--line);border-radius:15px;box-shadow:0 8px 30px #0b1f3a08;transition:.2s}.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px #0b1f3a12}
-    .icon{width:48px;height:48px;border-radius:12px;background:#eaf2ff;color:var(--blue);display:grid;place-items:center;font-size:23px;margin-bottom:20px}.card h3{margin:0 0 9px;color:var(--navy);font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
-    .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}.about-panel{background:linear-gradient(145deg,#0b1f3a,#164c82);border-radius:18px;min-height:340px;padding:35px;color:white;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}
-    .about-panel:after{content:"";position:absolute;width:260px;height:260px;border:35px solid #ffffff12;border-radius:50%;right:-65px;bottom:-100px}.about-panel .big{font-size:38px;font-weight:850;line-height:1.1;max-width:300px;position:relative;z-index:1}.about-panel small{color:#a9c8e8;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
-    .about-copy p{color:var(--muted)}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.ticks span{font-size:14px;font-weight:650;color:#30425c}.ticks span:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:9px}
-    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{border-top:2px solid #c9dcf6;padding-top:20px}.step b{color:var(--blue);font-size:13px;letter-spacing:1px}.step h3{color:var(--navy);margin:8px 0}.step p{font-size:14px;color:var(--muted);margin:0}
-    .cta{background:linear-gradient(110deg,#0b1f3a,#174b80);color:white;border-radius:20px;padding:55px;display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{color:white;margin:0 0 10px}.cta p{color:#c3d5e9;margin:0}
-    footer{background:#07172b;color:#c1cddd;padding:55px 0 25px}.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.foot .brand{color:white}.foot p{max-width:380px;color:#9fb0c5;font-size:14px}.foot-links{display:flex;gap:22px;flex-wrap:wrap;font-size:14px}.copyright{border-top:1px solid #ffffff1c;margin-top:35px;padding-top:20px;color:#8396ad;font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-    @media(max-width:850px){nav{gap:14px}.hero-grid{grid-template-columns:1fr;padding:65px 0}.visual{min-height:330px}.about{grid-template-columns:1fr;gap:35px}.cards{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:600px){.wrap{width:min(100% - 30px,1140px)}.nav{height:68px}nav{display:none}.nav>.btn{padding:10px 13px}.hero h1{letter-spacing:-1px}.hero-grid{gap:15px}.orb{width:220px;height:220px}.chip.one{left:-3px;top:15px}.chip.two{right:-5px;top:105px}.chip.three{bottom:0;left:0}.section{padding:65px 0}.cards,.process{grid-template-columns:1fr}.ticks{grid-template-columns:1fr}.cta{padding:32px 25px;align-items:flex-start;flex-direction:column}.copyright{flex-direction:column}}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="PraNav IT Solutions delivers IT infrastructure, networking, and IT support and maintenance for businesses.">
+<meta name="theme-color" content="#071b32">
+<title>PraNav IT Solutions | We Make (IT) Happen</title>
+<style>
+:root{--navy:#071b32;--navy2:#0d2b4b;--blue:#079bd0;--pink:#ed557c;--cyan:#32c2d5;--ink:#18283b;--muted:#617187;--pale:#f4f8fc;--line:#e3ebf3;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);line-height:1.65}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+.topline{background:#061426;color:#c7d7e8;font-size:12px;padding:8px 0}.topline .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{position:sticky;top:0;background:#fffF;backdrop-filter:blur(14px);z-index:10;border-bottom:1px solid var(--line)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}.logo{display:flex;align-items:center}.logo img{width:240px;height:auto;max-height:68px;object-fit:contain}
+nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:700;color:#34465b}nav a:hover{color:var(--blue)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:8px;background:var(--blue);color:#fff;font-weight:750;font-size:14px;box-shadow:0 8px 22px #079bd033;transition:.2s}.btn:hover{transform:translateY(-2px);background:#087eae}.btn.light{background:#fff;color:var(--navy);box-shadow:none}
+.hero{background:linear-gradient(115deg,#06172b 0%,#0a2d4e 58%,#075d82 100%);color:#fff;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:620px;height:620px;border:1px solid #ffffff17;border-radius:50%;right:-160px;top:-300px;box-shadow:0 0 0 70px #ffffff08,0 0 0 140px #ffffff05}
+.hero-grid{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:75px 0;position:relative}.kicker{color:#70d9e6;font-size:12px;font-weight:800;letter-spacing:2.3px;text-transform:uppercase}.hero h1{font-size:clamp(42px,5vw,64px);line-height:1.06;letter-spacing:-2px;margin:17px 0 20px;max-width:650px}.hero h1 span{color:#55cce0}.hero p{color:#d1deeb;font-size:18px;max-width:570px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.hero-art{position:relative;min-height:350px;display:grid;place-items:center}.network-orb{width:280px;height:280px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#34c8dc,#087eb5 60%,#07517b);display:grid;place-items:center;box-shadow:0 20px 80px #00a6d355;position:relative}.network-orb:before,.network-orb:after{content:"";position:absolute;inset:-25px;border:1px solid #ffffff50;border-radius:50%}.network-orb:after{inset:-55px;border-color:#ffffff22}.network-orb svg{width:150px}.float{position:absolute;padding:13px 17px;border:1px solid #ffffff38;background:#ffffff14;backdrop-filter:blur(12px);border-radius:12px;font-size:13px;color:#fff}.float b{display:block;font-size:15px}.f1{left:0;top:42px}.f2{right:-5px;top:125px}.f3{left:25px;bottom:25px}
+.trustbar{background:#fff;border-bottom:1px solid var(--line)}.trustgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:25px 0}.trustitem{display:flex;align-items:center;gap:13px;color:#40536a;font-size:14px;font-weight:700}.trusticon{width:40px;height:40px;border-radius:10px;background:#e8f7fb;color:#078dbd;display:grid;place-items:center;font-size:19px}
+.section{padding:88px 0}.alt{background:var(--pale)}.section-head{text-align:center;max-width:720px;margin:0 auto 46px}.section-head .kicker{color:#078dbd}.section-head h2{font-size:clamp(30px,3.3vw,43px);line-height:1.16;letter-spacing:-1.1px;color:var(--navy);margin:12px 0}.section-head p{color:var(--muted);margin:0}
+.servicegrid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.service{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:0 8px 28px #0b244008}.service .symbol{width:52px;height:52px;border-radius:13px;background:#e8f6fb;color:#078fbd;display:grid;place-items:center;font-size:25px;margin-bottom:20px}.service h3{margin:0 0 9px;color:var(--navy);font-size:22px}.service p{color:var(--muted);margin:0 0 17px}.service ul{padding-left:19px;margin:0;color:#40536a;font-size:14px;columns:2;column-gap:25px}.service li{margin:5px 0;break-inside:avoid}
+.aboutgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}.aboutvisual{background:linear-gradient(145deg,#09233e,#0879a5);border-radius:18px;min-height:340px;padding:35px;color:white;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.aboutvisual:after{content:"";position:absolute;width:280px;height:280px;border:35px solid #ffffff12;border-radius:50%;right:-90px;bottom:-120px}.aboutvisual img{width:min(100%,300px);background:#fff;border-radius:8px;padding:8px}.aboutvisual strong{font-size:28px;line-height:1.2;max-width:290px;position:relative;z-index:1}.aboutcopy h2{font-size:40px;line-height:1.15;color:var(--navy);letter-spacing:-1px;margin:12px 0}.aboutcopy p{color:var(--muted)}
+.client-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:35px}.client-head h2{font-size:clamp(30px,3.2vw,42px);color:var(--navy);margin:8px 0 0;line-height:1.15}.client-head p{max-width:440px;color:var(--muted);margin:0}.count{font-size:13px;font-weight:800;color:#078bb8;letter-spacing:1px;text-transform:uppercase}
+.clients{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.client{background:#fff;border:1px solid var(--line);border-radius:15px;padding:24px;min-height:185px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 7px 25px #0b244006}.clientlogo{height:64px;display:flex;align-items:center;justify-content:flex-start;font-weight:900;font-size:21px;letter-spacing:-.5px;color:#173a5b}.clientlogo .initial{width:45px;height:45px;border-radius:12px;background:#e8f6fb;color:#078dbd;display:grid;place-items:center;margin-right:12px;font-size:17px}.client:nth-child(2) .clientlogo{color:#123c73}.client:nth-child(3) .clientlogo{color:#6b4b86}.client:nth-child(4) .clientlogo{color:#168d92}.client:nth-child(5) .clientlogo{color:#9b4d2d}.client:nth-child(6) .clientlogo{color:#1764a0}.client h3{font-size:16px;margin:13px 0 5px;color:var(--navy)}.client p{font-size:13px;color:var(--muted);margin:0}.client .tag{font-size:10px;text-transform:uppercase;letter-spacing:1.2px;color:#078bb8;font-weight:800}
+.note{font-size:12px;color:#738197;margin-top:18px}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.step{border-top:2px solid #b8dce8;padding-top:18px}.step b{color:#078dbd;font-size:12px;letter-spacing:1px}.step h3{color:var(--navy);margin:7px 0}.step p{color:var(--muted);font-size:14px;margin:0}
+.contact{background:linear-gradient(110deg,#061a30,#0c4269);color:#fff;border-radius:20px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:30px}.contact h2{font-size:36px;line-height:1.15;margin:0 0 10px}.contact p{color:#c6d7e7;margin:0}.contact-actions{display:flex;gap:12px;flex-wrap:wrap}.contact .outline{border:1px solid #ffffff55;background:transparent;color:white;box-shadow:none}
+footer{background:#051426;color:#c4d3e2;padding:50px 0 22px}.foot{display:flex;justify-content:space-between;gap:35px;flex-wrap:wrap}.foot img{width:230px;background:#fff;border-radius:6px;padding:5px}.foot p{max-width:390px;color:#9fb1c5;font-size:14px}.footlinks{display:flex;gap:22px;flex-wrap:wrap;font-size:14px}.foot a:hover{color:#5dd3e1}.copyright{border-top:1px solid #ffffff1c;margin-top:32px;padding-top:18px;font-size:12px;color:#8397ad;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){nav{gap:13px}.logo img{width:195px}.hero-grid{grid-template-columns:1fr;padding:65px 0}.hero-art{min-height:320px}.aboutgrid{grid-template-columns:1fr;gap:35px}.clients{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.wrap{width:calc(100% - 30px)}.topline .wrap{justify-content:center}.nav{height:70px}.logo img{width:180px}nav{display:none}.nav>.btn{padding:10px 13px}.hero h1{letter-spacing:-1px}.hero-grid{gap:15px}.network-orb{width:220px;height:220px}.float{font-size:11px;padding:10px}.f1{left:-4px}.f2{right:-4px}.trustgrid{grid-template-columns:1fr;gap:12px}.section{padding:65px 0}.servicegrid,.clients,.process{grid-template-columns:1fr}.service ul{columns:1}.client-head{display:block}.client-head p{margin-top:12px}.contact{padding:30px 24px;display:block}.contact-actions{margin-top:22px}.contact h2{font-size:30px}.copyright{display:block}.copyright span{display:block;margin:5px 0}}
+</style>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#home" aria-label="PraNav IT Solutions home"><span class="mark">P</span><span>PraNav IT Solutions<small>TECHNOLOGY • TRUST • PROGRESS</small></span></a>
-    <nav aria-label="Main navigation"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a></nav>
-    <a class="btn" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
-  </div>
-</header>
+<div class="topline"><div class="wrap"><span>IT Infrastructure • Networking • IT Support</span><span><a href="mailto:info@pranavitsolutions.com">info@pranavitsolutions.com</a> &nbsp; | &nbsp; <a href="tel:08028602402">080 2860 2402</a></span></div></div>
+<header><div class="wrap nav">
+<a class="logo" href="#home"><img src="assets/pranav-logo.webp" alt="PraNav IT Solutions — We Make (IT) Happen"></a>
+<nav><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#clients">Our Clients</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Talk to us ↗</a>
+</div></header>
 <main>
-  <section class="hero" id="home">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow">Reliable technology. Real business value.</div>
-        <h1>Technology that moves your business forward.</h1>
-        <p>Practical IT solutions, dependable support and thoughtful technology services that help your business work smarter and grow with confidence.</p>
-        <div class="actions"><a class="btn" href="#services">Explore our services</a><a class="btn outline" href="#contact">Contact our team</a></div>
-      </div>
-      <div class="visual" aria-hidden="true">
-        <div class="orb"><svg width="150" height="150" viewBox="0 0 150 150" fill="none"><path d="M75 15L126 44V106L75 135L24 106V44L75 15Z" stroke="white" stroke-width="3"/><path d="M49 76L67 94L103 56" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="chip one"><strong>IT that works</strong>Reliable support</div><div class="chip two"><strong>Built around you</strong>Business-first thinking</div><div class="chip three"><strong>Ready for what’s next</strong>Scalable technology</div>
-      </div>
-    </div>
-  </section>
-  <section class="section" id="services">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">What we do</div><h2>Technology services for everyday business needs</h2><p>From keeping systems running to improving the way teams work, we help make technology simpler and more dependable.</p></div>
-      <div class="cards">
-        <article class="card"><div class="icon">⌘</div><h3>IT Infrastructure</h3><p>Infrastructure planning, setup and maintenance to support a stable and secure working environment.</p></article>
-        <article class="card"><div class="icon">☁</div><h3>Cloud & DevOps</h3><p>Cloud adoption, deployment automation and operational practices designed for consistency and scale.</p></article>
-        <article class="card"><div class="icon">⌁</div><h3>Network Solutions</h3><p>Network setup, connectivity, monitoring and troubleshooting to keep your teams connected.</p></article>
-        <article class="card"><div class="icon">◈</div><h3>Managed IT Support</h3><p>Responsive technical assistance, system administration and ongoing IT operations support.</p></article>
-        <article class="card"><div class="icon">▣</div><h3>Security & Monitoring</h3><p>Practical monitoring and security-focused processes that improve visibility and reduce operational risk.</p></article>
-        <article class="card"><div class="icon">↗</div><h3>IT Consulting</h3><p>Clear guidance to evaluate technology choices, improve workflows and plan future IT needs.</p></article>
-      </div>
-    </div>
-  </section>
-  <section class="section alt" id="about">
-    <div class="wrap about">
-      <div class="about-panel"><small>PraNav IT Solutions</small><div class="big">Technology should make work easier.</div><div>Thoughtful solutions. Dependable delivery.</div></div>
-      <div class="about-copy"><div class="eyebrow">Who we are</div><h2>A practical technology partner for your business</h2><p>PraNav IT Solutions is presented here as a business-focused IT services brand. Our approach is to understand your needs, recommend the right-fit technology and support dependable day-to-day operations.</p><p><strong>Our commitment:</strong> clear communication, responsible execution and solutions designed around business outcomes.</p><div class="ticks"><span>Business-first approach</span><span>Reliable support</span><span>Scalable solutions</span><span>Continuous improvement</span></div></div>
-    </div>
-  </section>
-  <section class="section" id="approach">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">How we work</div><h2>A straightforward path from need to solution</h2><p>Good technology starts with understanding the problem and stays effective through consistent support.</p></div>
-      <div class="process">
-        <div class="step"><b>01 / DISCOVER</b><h3>Understand</h3><p>We learn about your goals, current setup and business requirements.</p></div>
-        <div class="step"><b>02 / PLAN</b><h3>Recommend</h3><p>We outline a practical approach, priorities and implementation plan.</p></div>
-        <div class="step"><b>03 / DELIVER</b><h3>Implement</h3><p>We put the agreed solution in place with care and clear communication.</p></div>
-        <div class="step"><b>04 / SUPPORT</b><h3>Improve</h3><p>We help maintain performance and identify opportunities to improve.</p></div>
-      </div>
-    </div>
-  </section>
-  <section class="section alt" id="contact">
-    <div class="wrap">
-      <div class="cta"><div><h2>Let’s make technology work for you.</h2><p>Tell us what your business needs. We’ll be happy to start a conversation.</p></div><a class="btn" href="mailto:hello@yourcompany.com?subject=IT%20services%20enquiry">Email our team ↗</a></div>
-    </div>
-  </section>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="kicker">We Make (IT) Happen</div><h1>Reliable IT. <span>Connected</span> businesses.</h1><p>From dependable IT infrastructure and networking to responsive support and maintenance, PraNav IT Solutions helps businesses keep their technology running smoothly.</p><div class="hero-actions"><a class="btn" href="#services">Explore our services</a><a class="btn light" href="#clients">Meet our clients</a></div></div>
+<div class="hero-art" aria-hidden="true"><div class="network-orb"><svg viewBox="0 0 160 160" fill="none"><path d="M22 112L57 77L84 97L135 39M57 77L49 37M84 97L91 132M22 112L22 138M135 39L140 17" stroke="white" stroke-width="5" stroke-linecap="round"/><g fill="#fff"><circle cx="22" cy="112" r="8"/><circle cx="57" cy="77" r="8"/><circle cx="84" cy="97" r="8"/><circle cx="135" cy="39" r="8"/><circle cx="49" cy="37" r="7"/><circle cx="91" cy="132" r="7"/></g></svg></div><div class="float f1"><b>IT Infrastructure</b>Built for reliability</div><div class="float f2"><b>Network solutions</b>Connected with confidence</div><div class="float f3"><b>IT Support</b>Help when it matters</div></div>
+</div></section>
+<div class="trustbar"><div class="wrap trustgrid"><div class="trustitem"><span class="trusticon">⌘</span>Business-focused IT solutions</div><div class="trustitem"><span class="trusticon">⌁</span>Infrastructure & network expertise</div><div class="trustitem"><span class="trusticon">✓</span>Ongoing support & maintenance</div></div></div>
+<section class="section" id="services"><div class="wrap"><div class="section-head"><div class="kicker">What we do</div><h2>Technology services that keep your business moving</h2><p>Focused IT services to help your people stay productive and your business stay connected.</p></div>
+<div class="servicegrid">
+<article class="service"><div class="symbol">⌘</div><h3>IT Infrastructure & Networking</h3><p>Plan, deploy and maintain the technology foundation your organisation depends on.</p><ul><li>IT infrastructure setup</li><li>LAN/WAN networking</li><li>Structured cabling</li><li>Wi-Fi and wireless networks</li><li>Routers, switches and firewalls</li><li>Server room and data-centre cabling</li><li>Network audits</li><li>CCTV and surveillance solutions</li></ul></article>
+<article class="service"><div class="symbol">⚙</div><h3>IT Support & Maintenance</h3><p>Practical technical support and ongoing care to keep workplace systems available and dependable.</p><ul><li>Desktop and laptop support</li><li>Server support and maintenance</li><li>Hardware troubleshooting</li><li>Preventive maintenance</li><li>Installation and deployment</li><li>IT asset and device support</li><li>Network troubleshooting</li><li>Infrastructure upkeep</li></ul></article>
+</div></div></section>
+<section class="section alt" id="about"><div class="wrap aboutgrid">
+<div class="aboutvisual"><img src="assets/pranav-logo.webp" alt="PraNav IT Solutions logo"><strong>We Make (IT) Happen.</strong><span>Practical technology. Dependable support.</span></div>
+<div class="aboutcopy"><div class="kicker">About PraNav</div><h2>Your IT partner for everyday business continuity</h2><p>PraNav IT Solutions is an IT infrastructure solutions and services organisation that enables business results by catalysing transformation. We combine quality-focused processes, experience in the IT infrastructure product domain and collaboration with trusted IT partners to align technology decisions with business goals.</p><p>We provide IT consulting and practical technology support, helping organisations move from systems and processes that are not working to solutions that can improve performance, control infrastructure costs and make day-to-day operations more efficient.</p><p>We start with business needs—not with a product or investment. Our goal is to help clients make informed technology decisions that support revenue, profitability, customer experience and long-term business outcomes.</p><h3>One team. One vision.</h3><p>We believe teamwork is the force behind successful business relationships. By bringing people, partners and customers together around a shared goal, we work towards outcomes that create value for both organisations.</p></div>
+</div></section>
+<section class="section" id="clients"><div class="wrap">
+<div class="client-head"><div><div class="count">Trusted relationships · 06 client organisations</div><h2>Some of the organisations<br>we’re proud to support</h2></div><p>We value every client relationship. Here are six organisations shared by PraNav IT Solutions.</p></div>
+<div class="clients">
+<article class="client"><div><div class="clientlogo"><span class="initial">M</span>MAIORA</div><div class="tag">Data services & consulting</div><h3>Maiora IT Services and Consulting</h3><p>Maiora focuses on data integration, data engineering, data quality, data science, data migration and data visualisation, helping organisations make better use of complex data.</p></div><a class="btn" href="https://maiora.co/" target="_blank" rel="noopener">Visit website ↗</a></article>
+<article class="client"><div><div class="clientlogo"><span class="initial">SL</span>SandLogic</div><div class="tag">Enterprise AI & deep technology</div><h3>SandLogic Technologies</h3><p>SandLogic builds vertically integrated AI technology spanning custom silicon, compiler and runtime technologies, language models and enterprise applications, with a focus on edge and private AI.</p></div><a class="btn" href="https://www.sandlogic.com/" target="_blank" rel="noopener">Visit website ↗</a></article>
+<article class="client"><div><div class="clientlogo"><span class="initial">S</span>SPERA</div><div class="tag">Finance & business consulting</div><h3>SPERA Management</h3><p>Spera is a consulting and business-services group supporting finance operations, fund administration, compliance, governance and process improvement for organisations across multiple jurisdictions.</p></div><a class="btn" href="https://spera.sg/" target="_blank" rel="noopener">Visit website ↗</a></article>
+<article class="client"><div><div class="clientlogo"><span class="initial">A</span>AMILITE</div><div class="tag">Lighting design & manufacturing</div><h3>Amilite</h3><p>Amilite creates lighting solutions through design consultancy, custom fixtures, lighting automation and project management for commercial and architectural spaces.</p></div><a class="btn" href="https://www.amilite.in/" target="_blank" rel="noopener">Visit website ↗</a></article>
+<article class="client"><div><div class="clientlogo"><span class="initial">VA</span>VISHWAA</div><div class="tag">Apparel & textile manufacturing</div><h3>Vishwaa Apparel Private Limited</h3><p>Vishwaa Apparel Private Limited is an Indian private company registered in Bengaluru. Public company records classify its business activity under manufacture of other textiles.</p></div><a class="btn" href="https://www.zaubacorp.com/VISHWAA-APPAREL-PRIVATE-LIMITED-U17299KA2020PTC132508" target="_blank" rel="noopener">Company details ↗</a></article>
+<article class="client"><div><div class="clientlogo"><span class="initial">Y</span>YAMAHA</div><div class="tag">Motorcycle dealership</div><h3>Moto World – Yamaha</h3><p>Moto World is identified as a Yamaha dealer in Bengaluru, serving riders through motorcycle sales, service and genuine spares. The supplied link leads to Yamaha Motor India’s dealer locator.</p></div><a class="btn" href="https://www.yamaha-motor-india.com/" target="_blank" rel="noopener">Yamaha India ↗</a></article>
+</div>
+<p class="note">Client names are currently shown as text-based wordmarks, not official logo artwork. Please provide approved logo files (PNG, SVG or WebP) or written permission before using client logos. Descriptions above summarise publicly available information from each organisation’s website or public company records; they do not imply endorsement or a specific PraNav project outcome.</p>
+</div></section>
+<section class="section alt" id="approach"><div class="wrap"><div class="section-head"><div class="kicker">How we work</div><h2>A clear, dependable approach</h2><p>From understanding your requirements to supporting your environment after implementation.</p></div>
+<div class="process"><div class="step"><b>01 / UNDERSTAND</b><h3>Discover</h3><p>Understand your current IT setup, challenges and business needs.</p></div><div class="step"><b>02 / PLAN</b><h3>Recommend</h3><p>Identify the right infrastructure or support approach for your environment.</p></div><div class="step"><b>03 / IMPLEMENT</b><h3>Deliver</h3><p>Set up, configure or improve your systems with care.</p></div><div class="step"><b>04 / MAINTAIN</b><h3>Support</h3><p>Help keep your IT environment running reliably over time.</p></div></div>
+</div></section>
+<section class="section" id="contact"><div class="wrap"><div class="contact"><div><div class="kicker">Let’s work together</div><h2>Need dependable IT support?</h2><p>Talk to PraNav IT Solutions about your infrastructure, networking or IT support requirements.</p></div><div class="contact-actions"><a class="btn" href="mailto:info@pranavitsolutions.com?subject=IT%20Services%20Enquiry">Email us ↗</a><a class="btn outline" href="tel:08028602402">Call 080 2860 2402</a></div></div></div></section>
 </main>
-<footer>
-  <div class="wrap">
-    <div class="foot"><div><a class="brand" href="#home"><span class="mark">P</span><span>PraNav IT Solutions<small>TECHNOLOGY • TRUST • PROGRESS</small></span></a><p>Practical technology services and dependable IT support for modern businesses.</p></div><div class="foot-links"><a href="#services">Services</a><a href="#about">About</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a></div></div>
-    <div class="copyright"><span>© <span id="year"></span> PraNav IT Solutions. All rights reserved.</span><span>Built for clarity. Designed for growth.</span></div>
-  </div>
-</footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body>
-</html>
+<footer><div class="wrap"><div class="foot"><div><img src="assets/pranav-logo.webp" alt="PraNav IT Solutions"><p>IT Infrastructure & Networking · IT Support & Maintenance · IT Consulting</p></div><div class="footlinks"><a href="#services">Services</a><a href="#about">About</a><a href="#clients">Our Clients</a><a href="#contact">Contact</a><a href="https://pranavitsolutions.com/" target="_blank" rel="noopener">Existing website</a></div></div><div class="copyright"><span>© <span id="year"></span> PraNav IT Solutions. All rights reserved.</span><span>We Make (IT) Happen.</span></div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
