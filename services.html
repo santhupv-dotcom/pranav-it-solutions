@@ -115,6 +115,102 @@
 @media(max-width:850px){.navlinks{display:none}.hero{min-height:0}.hero-grid{grid-template-columns:1fr;padding:62px 0 38px}.hero h1{font-size:clamp(42px,8vw,58px);max-width:620px}.hero-copy p{font-size:15px}.art{height:300px;margin-top:5px}.client-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.client-grid{grid-template-columns:1fr}.client-card{min-height:180px}.hero h1{font-size:43px}.art{height:265px;transform:scale(.88);margin:-5px -15px}.logo-stage{height:100px}}
 @media(prefers-reduced-motion:reduce){.mega,.client-card,.logo-stage img{transition:none!important}}
+
+/* Final visual polish: transparent brand marks, balanced hero typography, refined depth */
+.brand,
+header .brand,
+.footer-brand .brand{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  padding:0!important;
+  box-shadow:none!important;
+  min-width:0!important;
+}
+.brand img,
+.footer-brand img,
+.statement img{
+  background:transparent!important;
+  background-color:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  padding:0!important;
+  box-shadow:none!important;
+  mix-blend-mode:normal!important;
+  object-fit:contain;
+}
+.brand img{width:190px!important;max-height:58px!important}
+.footer-brand img{width:190px!important;max-height:62px!important}
+.statement img{width:190px!important;max-height:68px!important}
+
+.hero{overflow:hidden;isolation:isolate}
+.hero-grid{
+  grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr)!important;
+  gap:clamp(24px,4vw,58px)!important;
+  padding:clamp(54px,7vw,82px) 0!important;
+}
+.hero-copy{
+  max-width:600px!important;
+  transform:translateZ(18px);
+}
+.hero h1{
+  font-size:clamp(38px,4.15vw,54px)!important;
+  line-height:1.08!important;
+  letter-spacing:-.052em!important;
+  max-width:560px!important;
+  margin:15px 0 19px!important;
+  text-wrap:balance;
+  text-shadow:0 7px 24px rgba(0,0,0,.16);
+}
+.hero-copy p{
+  max-width:510px!important;
+  font-size:clamp(14px,1.2vw,16px)!important;
+  line-height:1.7!important;
+  margin-bottom:24px!important;
+}
+.hero .eyebrow{font-size:10px!important;letter-spacing:.19em}
+.hero .actions .btn{padding:13px 17px!important;font-size:10px!important}
+.art{
+  height:370px!important;
+  transform-style:preserve-3d;
+  filter:drop-shadow(0 22px 42px rgba(0,0,0,.12));
+}
+.core{
+  width:205px!important;height:205px!important;
+  box-shadow:0 0 0 17px rgba(57,198,213,.10),0 0 0 42px rgba(57,198,213,.055),0 0 75px rgba(36,185,216,.34)!important;
+  transform:translateZ(35px);
+}
+.core svg{width:96px!important}
+.ring{width:300px!important;height:300px!important}
+.float{transform:translateZ(24px);backdrop-filter:blur(12px)}
+.hero:after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:520px;height:520px;right:-220px;top:5%;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(0,172,205,.12),rgba(0,172,205,0) 68%);
+}
+@media(max-width:850px){
+  .hero-grid{grid-template-columns:1fr!important;padding:48px 0 30px!important;gap:8px!important}
+  .hero-copy{max-width:650px!important}
+  .hero h1{font-size:clamp(35px,6.8vw,46px)!important;max-width:540px!important;line-height:1.09!important}
+  .hero-copy p{font-size:15px!important;max-width:560px!important}
+  .art{height:280px!important;margin:0!important}
+}
+@media(max-width:560px){
+  .brand img{width:156px!important;max-height:48px!important}
+  .footer-brand img{width:160px!important;max-height:52px!important}
+  .hero-grid{padding:42px 0 22px!important}
+  .hero h1{font-size:clamp(32px,9vw,39px)!important;line-height:1.1!important;max-width:100%!important}
+  .hero-copy p{font-size:14px!important;line-height:1.65!important}
+  .art{height:235px!important}
+  .core{width:160px!important;height:160px!important}
+  .ring{width:240px!important;height:240px!important}
+  .float{font-size:8px!important;padding:9px 10px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-copy,.art,.core,.float{transform:none!important;filter:none!important}
+}
+
 </style></head><body><div class="topline"><div class="wrap"><span>IT INFRASTRUCTURE · NETWORKING · TECHNOLOGY INTEGRATION</span><span>INFO@PRANAVITSOLUTIONS.COM · 08028602402</span></div></div><header class="header"><div class="wrap nav"><a class="brand" href="index.html"><img src="assets/pranav-logo-transparent.png" alt="PraNav IT Solutions"></a><nav class="navlinks"><div class="navgroup"><a href="index.html">Home</a><div class="mega"><div class="mega-intro"><b>Practical technology. Dependable progress.</b><span>Home at PraNav IT Solutions</span></div><a class="mega-link" href="index.html"><b>Explore the homepage ↗</b><small>See how PraNav connects infrastructure, applications and people.</small></a><a class="mega-link" href="index.html#services"><b>Featured capabilities ↗</b><small>Discover the technology services we deliver.</small></a><a class="mega-link" href="index.html#clients"><b>Client portfolio ↗</b><small>Meet organisations in our client portfolio.</small></a><a class="mega-link" href="index.html#contact"><b>Start a conversation ↗</b><small>Talk to our team about your requirements.</small></a></div></div><div class="navgroup"><a href="index.html#about">About</a><div class="mega"><div class="mega-intro"><b>A technology partner focused on outcomes.</b><span>About at PraNav IT Solutions</span></div><a class="mega-link" href="index.html#about"><b>Who we are ↗</b><small>Learn about PraNav IT Solutions and our story.</small></a><a class="mega-link" href="index.html#about"><b>Our story ↗</b><small>Business-focused technology, shaped around your needs.</small></a><a class="mega-link" href="index.html#about"><b>Our values ↗</b><small>One team, one vision and lasting partnerships.</small></a><a class="mega-link" href="index.html#approach"><b>Why PraNav ↗</b><small>A practical approach to technology decisions.</small></a></div></div><div class="navgroup"><a href="services.html">Services</a><div class="mega"><div class="mega-intro"><b>Connect the technology behind your business.</b><span>Services at PraNav IT Solutions</span></div><a class="mega-link" href="services.html#erp"><b>Enterprise integration ↗</b><small>ERP, CRM, analytics and custom application integration.</small></a><a class="mega-link" href="services.html#cloud"><b>Cloud & infrastructure ↗</b><small>Cloud, network and hybrid infrastructure.</small></a><a class="mega-link" href="services.html#security"><b>Security & networking ↗</b><small>Security, identity, endpoint and network solutions.</small></a><a class="mega-link" href="services.html"><b>View all 12 services ↗</b><small>Explore the full PraNav service portfolio.</small></a></div></div><div class="navgroup"><a href="index.html#approach">Approach</a><div class="mega"><div class="mega-intro"><b>One team. One vision. Shared outcomes.</b><span>Approach at PraNav IT Solutions</span></div><a class="mega-link" href="index.html#approach"><b>Understand ↗</b><small>Start with your business needs and challenges.</small></a><a class="mega-link" href="index.html#approach"><b>Align ↗</b><small>Plan a fit-for-purpose solution together.</small></a><a class="mega-link" href="index.html#approach"><b>Deliver ↗</b><small>Bring services, products and partners together.</small></a><a class="mega-link" href="index.html#approach"><b>Improve ↗</b><small>Support continuous improvement and better outcomes.</small></a></div></div><div class="navgroup"><a href="index.html#clients">Clients</a><div class="mega"><div class="mega-intro"><b>Relationships built on trust and delivery.</b><span>Clients at PraNav IT Solutions</span></div><a class="mega-link" href="clients/maiora.html"><b>Maiora ↗</b><small>Data, engineering and technology.</small></a><a class="mega-link" href="clients/sandlogic.html"><b>SandLogic Technologies ↗</b><small>AI silicon and enterprise AI.</small></a><a class="mega-link" href="clients/spera.html"><b>SPERA Management ↗</b><small>Corporate finance and business services.</small></a><a class="mega-link" href="index.html#clients"><b>View all clients ↗</b><small>Explore all six client profiles.</small></a></div></div><div class="navgroup"><a href="careers.html">Careers</a><div class="mega"><div class="mega-intro"><b>Bring your curiosity. Build what comes next.</b><span>Careers at PraNav IT Solutions</span></div><a class="mega-link" href="careers.html"><b>Life at PraNav ↗</b><small>A collaborative, learning-focused environment.</small></a><a class="mega-link" href="careers.html#opportunities"><b>Technology opportunities ↗</b><small>Explore areas across infrastructure, cloud and support.</small></a><a class="mega-link" href="mailto:info@pranavitsolutions.com?subject=Career%20Enquiry"><b>Share your profile ↗</b><small>Introduce yourself to the PraNav team.</small></a><a class="mega-link" href="careers.html#contact"><b>Career enquiries ↗</b><small>Get in touch about future opportunities.</small></a></div></div><div class="navgroup"><a href="index.html#contact">Contact</a><div class="mega"><div class="mega-intro"><b>Let's talk about what your business needs.</b><span>Contact at PraNav IT Solutions</span></div><a class="mega-link" href="mailto:info@pranavitsolutions.com"><b>Email PraNav ↗</b><small>info@pranavitsolutions.com</small></a><a class="mega-link" href="tel:08028602402"><b>Call our team ↗</b><small>08028602402</small></a><a class="mega-link" href="index.html#contact"><b>Send an enquiry ↗</b><small>Start a conversation with our team.</small></a><a class="mega-link" href="careers.html"><b>Careers enquiry ↗</b><small>Ask about opportunities at PraNav.</small></a></div></div></nav><a class="nav-cta" href="index.html#contact">Let's Talk ↗</a></div></header><main><section class="pagehero"><div class="wrap"><div class="eyebrow light">OUR SERVICES</div><h1>Bring your technology together.</h1><p>We help organisations connect applications, data, infrastructure and people through practical integration services designed around business needs.</p></div></section><section class="section"><div class="wrap"><div class="head"><div class="eyebrow">OUR CAPABILITIES</div><h2>12 ways to make technology work better.</h2><p>Every engagement begins by understanding your existing environment, priorities and desired outcomes.</p></div><div class="service-list"><article class="service-detail" id="erp"><div class="num">01 / CAPABILITY</div><h3>Enterprise Resource Planning (ERP) Integration</h3><p>Connect ERP platforms with existing business applications to streamline processes, improve information flow and reduce duplicate work.</p><div class="tech">SAP · Oracle · Microsoft Dynamics</div></article><article class="service-detail"><div class="num">02 / CAPABILITY</div><h3>Customer Relationship Management (CRM) Integration</h3><p>Bring customer information and workflows together across CRM and business systems to support consistent sales and service experiences.</p><div class="tech">Salesforce · HubSpot · Zoho CRM</div></article><article class="service-detail"><div class="num">03 / CAPABILITY</div><h3>Data Analytics &amp; Business Intelligence Integration</h3><p>Connect data sources with analytics and BI platforms to improve visibility, reporting and decision-making.</p><div class="tech">Tableau · Power BI · Qlik</div></article><article class="service-detail" id="cloud"><div class="num">04 / CAPABILITY</div><h3>Cloud Services Integration</h3><p>Connect cloud platforms with on-premises infrastructure or other cloud environments to support hybrid and multi-cloud operations.</p><div class="tech">AWS · Microsoft Azure · Google Cloud</div></article><article class="service-detail"><div class="num">05 / CAPABILITY</div><h3>Unified Communications Integration</h3><p>Bring voice, video conferencing and collaboration platforms together for smoother communication across teams.</p><div class="tech">VoIP · Video conferencing · Collaboration</div></article><article class="service-detail" id="security"><div class="num">06 / CAPABILITY</div><h3>Network Infrastructure Integration</h3><p>Integrate routers, switches, firewalls and VPNs to create robust, secure network environments.</p><div class="tech">Routers · Switches · Firewalls · VPNs</div></article><article class="service-detail"><div class="num">07 / CAPABILITY</div><h3>Security Solutions Integration</h3><p>Connect security technologies to improve visibility, coordinate controls and strengthen organisational security posture.</p><div class="tech">SIEM · IAM · Endpoint security</div></article><article class="service-detail"><div class="num">08 / CAPABILITY</div><h3>Internet of Things (IoT) Integration</h3><p>Connect devices and sensors with business systems to collect and use real-time operational data.</p><div class="tech">Connected devices · Sensors · Telemetry</div></article><article class="service-detail"><div class="num">09 / CAPABILITY</div><h3>Supply Chain Management (SCM) Integration</h3><p>Connect supply chain systems and workflows to support inventory, logistics and supplier relationship processes.</p><div class="tech">Inventory · Logistics · Supplier workflows</div></article><article class="service-detail"><div class="num">10 / CAPABILITY</div><h3>Workflow Automation Integration</h3><p>Integrate automation platforms with business applications to reduce repetitive tasks and streamline approvals.</p><div class="tech">Zapier · Power Automate · UiPath</div></article><article class="service-detail"><div class="num">11 / CAPABILITY</div><h3>Compliance &amp; Regulatory Integration</h3><p>Connect compliance management and reporting tools to support evidence collection and regulatory workflows.</p><div class="tech">GDPR · HIPAA · PCI DSS</div></article><article class="service-detail"><div class="num">12 / CAPABILITY</div><h3>Custom Application Integration</h3><p>Connect custom-built and legacy applications with third-party solutions to improve interoperability and extend existing systems.</p><div class="tech">APIs · Legacy systems · Third-party platforms</div></article></div></div></section><section class="section mist"><div class="wrap split"><div class="copy"><div class="eyebrow">A BUSINESS-FOCUSED APPROACH</div><h2>Technology should solve the problem—not become the problem.</h2><p>We begin with your business requirements, assess the systems and processes involved, and help shape a practical path forward.</p></div><aside class="profile-side"><h3>Let's discuss your requirements.</h3><p>Whether you are connecting business applications, modernising infrastructure or improving workflows, start a conversation with our team.</p><a class="btn blue" href="mailto:info@pranavitsolutions.com?subject=Services%20Enquiry">Contact PraNav ↗</a></aside></div></section></main><footer class="footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><a href="index.html"><img src="assets/pranav-logo-transparent.png" alt="PraNav IT Solutions"></a><p>Practical IT infrastructure, integration and support services aligned to the way your business works. We Make (IT) Happen.</p></div><div class="footer-links"><a href="index.html">Home</a><a href="services.html">Services</a><a href="index.html#clients">Clients</a><a href="careers.html">Careers</a><a href="mailto:info@pranavitsolutions.com">Email</a><a href="tel:08028602402">Call</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> PraNav IT Solutions. All rights reserved.</span><span>WE MAKE (IT) HAPPEN.</span></div></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script>
 <script>
 (function(){

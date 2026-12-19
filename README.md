@@ -1,22 +1,11 @@
-# PraNav IT Solutions — refined interactive website
+# PraNav IT Solutions — final visual refinement
 
-## What's included
-- `index.html` — refined homepage with compact hero and client portfolio
-- `services.html` — service catalogue
-- `careers.html` — careers page
-- `clients/` — six client profile pages
-- `assets/` — PraNav and client logo artwork, including clean-canvas variants
-
-## Design refinements
-- Client logos are displayed on a clean white canvas with no logo-card background blocks.
-- Dark backgrounds are removed from SPERA and Amilite logo artwork where possible; wordmarks are recoloured for legibility on white.
-- All primary desktop navigation tabs (Home, About, Services, Approach, Clients, Careers, Contact) have hover/focus dropdown panels with explanatory links.
-- The homepage hero has a smaller, more balanced headline, shorter supporting copy and a reduced 3D visual.
-- Cards and hero visuals retain pointer-responsive effects; mobile layout is touch-friendly.
+- Transparent PraNav and Maiora logo assets are used without white header/footer capsules.
+- Footer and statement logos no longer receive white image backgrounds or padding.
+- Homepage headline is reduced and balanced across desktop and mobile.
+- Supporting copy and calls-to-action have tighter spacing.
+- The 3D hero orb and floating capability labels remain responsive with restrained depth and glow.
+- All main pages, client pages, logos and assets are included.
 
 ## Publish
-Upload/replace the complete `index.html`, `services.html`, `careers.html`, `clients/`, and `assets/` structure in the existing GitHub repository. Commit to `main` and allow GitHub Pages to redeploy.
-
-
-## Transparent PraNav and Maiora logos
-The PraNav and Maiora logo backgrounds have been removed and their transparent PNG versions are used throughout the site. This lets the original coloured marks sit directly on the dark navigation/hero background, matching the Yamaha and Amilite treatment.
+Extract this ZIP and upload/replace the complete contents in the existing GitHub repository, preserving `assets/` and `clients/` folders. Commit to `main`; GitHub Pages will redeploy.
