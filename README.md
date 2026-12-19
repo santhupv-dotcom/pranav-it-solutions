@@ -2,6 +2,7 @@
 
 ## Files and folders
 - `index.html` — main company website
+- `services.html` — dedicated services page with all 12 integration service areas
 - `assets/pranav-logo.webp` — supplied PraNav logo
 - `clients/maiora.html`
 - `clients/sandlogic.html`
@@ -16,9 +17,10 @@
 3. Click Add file → Upload files.
 4. Upload/replace `index.html`.
 5. Upload the `assets` folder.
-6. Upload the complete `clients` folder with all six HTML pages.
-7. Commit changes to the `main` branch.
-8. Wait for GitHub Pages to redeploy.
+6. Upload `services.html` to the repository root.
+7. Upload the complete `clients` folder with all six HTML pages.
+8. Commit changes to the `main` branch.
+9. Wait for GitHub Pages to redeploy.
 
 Keep the folder structure exactly as supplied. The client profile pages link back to `../index.html` and load the logo from `../assets/`.
 
