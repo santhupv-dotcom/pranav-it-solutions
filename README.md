@@ -1,15 +1,22 @@
-# PraNav IT Solutions — 3D interactive redesign
-- `index.html`: redesigned homepage and client showcase
-- `services.html`: 12 service areas
-- `careers.html`: careers page
-- `clients/`: six individual client pages
-- `assets/`: supplied high-quality PraNav, Maiora, SandLogic, Amilite and Yamaha logo files
+# PraNav IT Solutions — refined interactive website
 
-## Upload
-Extract the ZIP. In the existing GitHub repository, replace `index.html`, `services.html`, `careers.html`, and the complete `assets` and `clients` folders. Keep the directory structure. Commit to `main`; GitHub Pages will deploy the update.
+## What's included
+- `index.html` — refined homepage with compact hero and client portfolio
+- `services.html` — service catalogue
+- `careers.html` — careers page
+- `clients/` — six client profile pages
+- `assets/` — PraNav and client logo artwork, including clean-canvas variants
 
-## Interaction
-Desktop navigation includes hover mega-menus with page previews. Hero visuals and cards respond to mouse movement with subtle 3D parallax/tilt. Reduced-motion preferences are respected; mobile layout stays touch-friendly.
+## Design refinements
+- Client logos are displayed on a clean white canvas with no logo-card background blocks.
+- Dark backgrounds are removed from SPERA and Amilite logo artwork where possible; wordmarks are recoloured for legibility on white.
+- All primary desktop navigation tabs (Home, About, Services, Approach, Clients, Careers, Contact) have hover/focus dropdown panels with explanatory links.
+- The homepage hero has a smaller, more balanced headline, shorter supporting copy and a reduced 3D visual.
+- Cards and hero visuals retain pointer-responsive effects; mobile layout is touch-friendly.
 
-## Logo notes
-The PraNav logo is presented on a white capsule/panel to preserve the original white-background artwork against dark navigation. Client logos use proportional containment, not stretching. The Amilite and SandLogic source images are smaller than the other supplied logos; Vishwaa still needs its official logo. Please confirm client-logo display permissions.
+## Publish
+Upload/replace the complete `index.html`, `services.html`, `careers.html`, `clients/`, and `assets/` structure in the existing GitHub repository. Commit to `main` and allow GitHub Pages to redeploy.
+
+
+## Transparent PraNav and Maiora logos
+The PraNav and Maiora logo backgrounds have been removed and their transparent PNG versions are used throughout the site. This lets the original coloured marks sit directly on the dark navigation/hero background, matching the Yamaha and Amilite treatment.
