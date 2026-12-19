@@ -1,35 +1,27 @@
-# PraNav IT Solutions — premium corporate website
+# PraNav IT Solutions — redesigned corporate website
 
-## Website structure
-- `index.html` — redesigned homepage
-- `services.html` — dedicated page with all 12 integration capabilities
-- `careers.html` — careers, culture, opportunities, application instructions and FAQ
-- `clients/` — six dedicated client profile pages
-- `assets/` — PraNav logo and five supplied client logos, plus a temporary Vishwaa wordmark
+## Files
+- `index.html` — homepage
+- `services.html` — all 12 service areas
+- `careers.html` — careers and candidate contact page
+- `clients/` — six separate client profile pages
+- `assets/` — original supplied logo files
 
-## Upload to GitHub Pages
+## Logo handling
+The supplied PraNav and client logo files are kept unchanged. The website displays them using proportional contain sizing rather than stretching or cropping. Vishwaa currently uses a simple text wordmark because an official logo has not been supplied.
+
+## Publish on GitHub Pages
 1. Extract this ZIP.
-2. Open https://github.com/santhupv-dotcom/pranav-it-solutions
-3. Choose Add file → Upload files.
-4. Upload/replace `index.html`, `services.html` and `careers.html`.
-5. Upload the complete `assets` folder, replacing existing files.
-6. Upload the complete `clients` folder, replacing existing files.
-7. Commit changes to `main`.
-8. Wait for GitHub Pages to redeploy.
+2. Open your existing repository: https://github.com/santhupv-dotcom/pranav-it-solutions
+3. Upload and replace `index.html`, `services.html`, and `careers.html`.
+4. Upload and replace the complete `assets` folder.
+5. Upload and replace the complete `clients` folder.
+6. Commit the changes to `main`.
+7. Wait for GitHub Pages to finish deploying.
 
-Keep the folder structure exactly as supplied. Do not upload the ZIP itself.
+Keep all folders in the same structure. Do not upload only the HTML files or the ZIP itself.
 
-## Careers page
-- Careers page is an introduction and candidate contact page.
-- No live job vacancies are claimed. Add confirmed vacancies when available.
-- Candidate applications are directed to info@pranavitsolutions.com.
-
-## Design
-This is an original PraNav design using an enterprise technology website as a broad visual reference. It does not copy Milestone Technologies' text, branding, code or page layouts. The design uses PraNav's own logo and colour accents.
-
-## Content and permissions
-- Six client names are displayed. Five supplied client logos are used; Vishwaa currently has a temporary text-based wordmark pending official artwork.
-- Confirm authorisation to display client names and logos publicly.
-- Client profiles use brief public-facing descriptions. Confirm them with each organisation before publication.
-- No client-specific PraNav work or outcomes are claimed; those details can be added after confirmation.
-- All twelve service areas are based on the service information provided by PraNav.
+## Notes
+- The visual direction is an original PraNav design informed by broad enterprise website conventions. It does not copy competitor code, text, logos or exact layouts.
+- No unverified customer counts, project outcomes, testimonials or job vacancies are claimed.
+- Please confirm permission to display each client's name and logo publicly.
