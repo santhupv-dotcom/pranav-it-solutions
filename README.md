@@ -1,33 +1,29 @@
-# PraNav IT Solutions website with dedicated client pages
+# PraNav IT Solutions — premium corporate website
 
-## Files and folders
-- `index.html` — main company website
-- `services.html` — dedicated services page with all 12 integration service areas
-- `assets/pranav-logo.webp` — supplied PraNav logo
-- `assets/maiora-logo.webp`, `assets/sandlogic-logo.webp`, `assets/spera-logo.webp`, `assets/amilite-logo.webp`, `assets/yamaha-logo.webp` — client logos supplied for this update
-- `clients/maiora.html`
-- `clients/sandlogic.html`
-- `clients/spera.html`
-- `clients/amilite.html`
-- `clients/vishwaa-apparels.html`
-- `clients/moto-world.html`
+## Website structure
+- `index.html` — redesigned homepage
+- `services.html` — dedicated page with all 12 integration capabilities
+- `clients/` — six dedicated client profile pages
+- `assets/` — PraNav logo and five supplied client logos, plus a temporary Vishwaa wordmark
 
-## Upload to the existing GitHub Pages repository
+## Upload to GitHub Pages
 1. Extract this ZIP.
 2. Open https://github.com/santhupv-dotcom/pranav-it-solutions
-3. Click Add file → Upload files.
-4. Upload/replace `index.html`.
-5. Upload the complete `assets` folder, including the new client logo files.
-6. Upload `services.html` to the repository root.
-7. Upload the complete `clients` folder with all six HTML pages.
-8. Commit changes to the `main` branch.
-9. Wait for GitHub Pages to redeploy.
+3. Choose Add file → Upload files.
+4. Upload/replace `index.html` and `services.html`.
+5. Upload the complete `assets` folder, replacing existing files.
+6. Upload the complete `clients` folder, replacing existing files.
+7. Commit changes to `main`.
+8. Wait for GitHub Pages to redeploy.
 
-Keep the folder structure exactly as supplied. The client profile pages link back to `../index.html` and load the logo from `../assets/`.
+Keep the folder structure exactly as supplied. Do not upload the ZIP itself.
 
-## Important content note
-The client business descriptions are based on their public websites or the supplied company registry page. The pages do not claim that PraNav delivered specific services to any named client. Each client page includes a section for PraNav's engagement scope that must be completed only after PraNav confirms the actual services and approves publication.
+## Design
+This is an original PraNav design using an enterprise technology website as a broad visual reference. It does not copy Milestone Technologies' text, branding, code or page layouts. The design uses PraNav's own logo and colour accents.
 
-Official client logos have not been embedded. Use logo files supplied or approved by the relevant organisations. Confirm permission before publicly displaying client names, logos, or case-study details.
-
-Vishwaa Apparel's official logo was not included in the supplied images, so a simple text treatment is used until its approved logo is provided.
+## Content and permissions
+- Six client names are displayed. Five supplied client logos are used; Vishwaa currently has a temporary text-based wordmark pending official artwork.
+- Confirm authorisation to display client names and logos publicly.
+- Client profiles use brief public-facing descriptions. Confirm them with each organisation before publication.
+- No client-specific PraNav work or outcomes are claimed; those details can be added after confirmation.
+- All twelve service areas are based on the service information provided by PraNav.

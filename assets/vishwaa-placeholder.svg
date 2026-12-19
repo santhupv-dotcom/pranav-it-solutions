@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="150" viewBox="0 0 520 150">
+<rect width="520" height="150" fill="#ffffff"/>
+<path d="M48 25 L100 25 L128 75 L100 125 L48 125 L20 75 Z" fill="#e8f5f8"/>
+<path d="M50 48 L75 105 L91 69 L107 105 L124 48" fill="none" stroke="#087da5" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="155" y="82" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#17334c">VISHWAA</text>
+<text x="158" y="111" font-family="Arial, sans-serif" font-size="17" letter-spacing="5" fill="#687b8c">APPARELS</text>
+</svg>
